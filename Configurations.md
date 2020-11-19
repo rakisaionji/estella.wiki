@@ -223,7 +223,7 @@ Configure keychip emulation.
 
 Enable keychip emulation. Disable to use a real keychip.
 
-## `id`
+## `keychipId`
 
 Default: `A69E-01A88888888`
 
